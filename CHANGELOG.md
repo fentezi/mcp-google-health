@@ -13,6 +13,7 @@
 - Makefile: local `run`/`build`, Docker run with `.env`, ports and token volume.
 - CI: lint, tests, govulncheck, Docker build.
 - Dependabot for GitHub Actions and Go modules.
+- Privacy policy.
 
 ### Security
 - Login URL requires a one-time key printed in the logs.
